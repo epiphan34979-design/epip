@@ -1,0 +1,4 @@
+interface:
+  display_name: "GrillMyRepo"
+  short_description: "Practice technical interviews grounded in your repository"
+  default_prompt: "Use $grill-my-repo to interview me about this repository one question at a time."
