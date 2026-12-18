@@ -4,7 +4,13 @@
 
 A Codex skill that follows a real code path, asks one question at a time, and ties feedback to a file, symbol and line. Each follow-up changes a condition based on your answer.
 
-## Quick start
+## Code drills
+
+After installation, type `$grill-my-repo` inside a Python project. The skill masks a real branch and compares your expression against the original on synthetic fixtures. Try `$grill-my-repo Give me a fill-in drill from examples/checkout`. Ask to export a standalone HTML report under `~/.grill-my-repo/` (Chinese labels).
+
+Automatic checks require Python 3.10+ and support a subset of expressions including comparisons, Boolean logic, indexing, len and dict.get. The interpreter never runs the project or arbitrary submitted code. Sample agreement covers only the selected fixtures. Other cases receive manual feedback.
+
+## Oral interview
 
 From the project root, use the [PowerShell or shell install commands](README.md#安装) to copy `skills/grill-my-repo` into your Codex skills directory. Open a fresh Codex session here and try:
 
